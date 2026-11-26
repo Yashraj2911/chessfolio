@@ -14,6 +14,19 @@ const BRONZE = "#8B7355";
 
 const entries = [
   {
+    year: "Mar 2026 – Present",
+    role: "Lead Software Engineer",
+    company: "SKD Consultancies, Nashik",
+    tech: ["Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+    bullets: [
+      "Multi-tenant SaaS unifying Marketing, Application, EC Processing, Liaison, and Claims across 15 roles and 6 modules",
+      "38-table PostgreSQL model with tenant isolation, RBAC, documents, workflows, and audit logs",
+      "Approval-based onboarding, route-level authorization, and secure sessions with Supabase Auth",
+      "Delivered on Next.js, React, and TypeScript — 75K lines of production code",
+      "NOVEG meat-retail storefront with weight-based options, OTP sign-in, and Razorpay",
+    ],
+  },
+  {
     year: "2025",
     role: "Software Engineer",
     company: "Hiba Inc",

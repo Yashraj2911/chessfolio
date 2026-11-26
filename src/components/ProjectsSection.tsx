@@ -30,6 +30,81 @@ type SupportingProject = {
 
 const featuredProjects: FeaturedProject[] = [
   {
+    title: "NCCL",
+    description:
+      "Nashik CS2 Community League site: seasons, franchises, auctions, fixtures, and match results in one place.",
+    highlights: [
+      "Player auction with franchise budgets and roster finalization",
+      "CS2 backup-round parser and a local snapshot uploader",
+      "Public seasons, teams, leaderboards, and news",
+      "Admin roles with privileged writes kept in the database",
+    ],
+    tech: ["Next.js", "React", "TypeScript", "Supabase"],
+    liveUrl: "https://ncclinfo.in",
+  },
+  {
+    title: "NOVEG",
+    description:
+      "Storefront and operations system for a Nashik protein brand: catalog, checkout, and a shop-floor counter app.",
+    highlights: [
+      "Product catalog, stores, recipes, and Razorpay checkout",
+      "Admin for orders, inventory demand, campaigns, and SEO",
+      "Companion counter app for sales, purchases, transfers, and waste",
+      "Spoken counter lines in Marathi, Hindi, and English",
+    ],
+    tech: ["Next.js", "Supabase", "Razorpay", "Expo"],
+    liveUrl: "https://noveg.co.in",
+  },
+  {
+    title: "NETRO",
+    description:
+      "Under construction. Local-first CS2 broadcast tool: an observer agent reads game state and a studio drives OBS overlays.",
+    highlights: [
+      "Game-state listener bound to the local machine",
+      "Scoreboard overlay for the broadcast",
+      "Single-PC and multi-PC production on the same match-data contract",
+      "OBS scene control, with the stream going out through OBS",
+    ],
+    tech: ["TypeScript", "React", "Vite", "Node"],
+  },
+  {
+    title: "Dealer Data",
+    description:
+      "Dealership dashboard that pulls books out of Tally Prime and turns them into sales, workshop, and finance views.",
+    highlights: [
+      "Tally XML and ODBC extraction into structured books",
+      "Viability, GST, sales, inventory, and workshop screens",
+      "Ledgers, vouchers, aging, and financial statements",
+      "Desktop collector plus a Next.js dashboard",
+    ],
+    tech: ["Next.js", "Python", "Tally", "TypeScript"],
+  },
+  {
+    title: "Morning Intelligence",
+    description:
+      "Internal brief that collects articles from premium news sources and assembles a daily intelligence PDF.",
+    highlights: [
+      "Source plugins, starting with Bloomberg via a dedicated Chrome profile",
+      "Keyword search, article store, and a job history",
+      "Next.js dashboard for sources, keywords, and past briefs",
+      "Electron shells for Mac and Windows around a local API",
+    ],
+    tech: ["Next.js", "Python", "FastAPI", "Electron"],
+  },
+  {
+    title: "Minx DSA Tracker",
+    description:
+      "Practice log for DSA: problems, solutions, revision, and shared groups.",
+    highlights: [
+      "Dashboard with difficulty mix and a revision queue",
+      "Solutions stored with language, complexity, and runtime notes",
+      "In-browser code editor on each problem",
+      "Invite-code groups with Clerk sign-in",
+    ],
+    tech: ["Next.js", "Prisma", "PostgreSQL", "Clerk"],
+    liveUrl: "https://minx-dsa-tracker.vercel.app/",
+  },
+  {
     title: "Incentra",
     description:
       "Multi-tenant SaaS platform for government incentive consulting spanning the full client lifecycle from lead generation through claims processing and certification.",
@@ -331,7 +406,7 @@ export default function ProjectsSection() {
           variants={containerVariants}
           initial={prefersReducedMotion ? "visible" : "hidden"}
           whileInView="visible"
-          viewport={{ amount: 0.2, once: true }}
+          viewport={{ amount: "some", once: true }}
         >
           {featuredProjects.map((project) => (
             <FeaturedCard key={project.title} project={project} />
